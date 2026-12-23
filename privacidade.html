@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Teleporta – Política de Privacidade / Privacy Policy</title>
+<style>
+  :root { --fg:#1b2a24; --bg:#f6faf8; --card:#ffffff; --muted:#566b62; --acc:#0b6b4a; --line:#d5e3dc; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg:#e6f0eb; --bg:#0e1512; --card:#16211c; --muted:#9bb2a7; --acc:#5fd2a2; --line:#27372f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:24px 18px 56px; }
+  h1 { font-size:1.7rem; margin:.2em 0 .1em; color:var(--acc); }
+  h2 { font-size:1.15rem; margin:1.8em 0 .4em; padding-top:.4em; border-top:1px solid var(--line); }
+  p, li { color:var(--fg); }
+  .muted { color:var(--muted); font-size:.92rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; margin:14px 0; }
+  nav a { display:inline-block; margin-right:14px; color:var(--acc); font-weight:600; }
+  a { color:var(--acc); }
+  ul { padding-left:1.2em; }
+  table { border-collapse:collapse; width:100%; font-size:.93rem; }
+  th, td { text-align:left; vertical-align:top; padding:8px 8px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; }
+  hr.big { border:0; border-top:3px solid var(--line); margin:48px 0 8px; }
+</style>
+</head>
+<body>
+<main>
+
+<nav><a href="#pt">Português</a><a href="#en">English</a></nav>
+
+<!-- ===================== PORTUGUÊS ===================== -->
+<section id="pt" lang="pt-BR">
+<h1>Teleporta – Política de Privacidade</h1>
+<p class="muted">Em vigor desde 23 de dezembro de 2026 · Última atualização: 23 de dezembro de 2026</p>
+
+<div class="card">
+<strong>Resumo.</strong> O Teleporta não tem conta, não tem anúncios, não tem análise de uso e não tem servidor próprio.
+Suas posições salvas, histórico, rotas e configurações ficam somente no seu aparelho. O app não envia a sua localização real aos desenvolvedores.
+Para mostrar mapas, buscar endereços e calcular rotas, ele consulta serviços de terceiros, descritos abaixo.
+</div>
+
+<h2>1. Quem somos e como falar conosco</h2>
+<p>Teleporta é um aplicativo para Android que define uma localização simulada no aparelho. Contato sobre privacidade:
+<a href="mailto:marcelokerry@gmail.com">marcelokerry@gmail.com</a>.</p>
+
+<h2>2. O que o app faz</h2>
+<p>Você escolhe um ponto, uma rota ou um arquivo GPX no mapa e o Teleporta informa essa posição ao Android como localização simulada.
+Para isso, você precisa selecionar o Teleporta em <em>Opções do desenvolvedor › Selecionar app de localização fictícia</em>.
+O app também oferece um joystick e um mapa flutuante, exibidos sobre outros apps, para mover o ponto simulado.</p>
+
+<h2>3. Dados que ficam somente no seu aparelho</h2>
+<ul>
+  <li>Posições salvas (favoritos), histórico, rotas e última localização usada.</li>
+  <li>Configurações do app: tema, cor, velocidades, tipo e tamanho do joystick.</li>
+  <li>Imagem de fundo, se você escolher uma na galeria (a cópia fica na área privada do app).</li>
+  <li>Relatório de erro: se o app fechar por falha, ele guarda um texto técnico no aparelho e mostra na próxima abertura com a opção de copiar. Nada é enviado automaticamente.</li>
+</ul>
+<p>Esses dados não são enviados a nós. Eles são apagados quando você desinstala o app ou limpa os dados dele nas configurações do Android. Você também pode remover favoritos e histórico dentro do app.</p>
+
+<h2>4. Localização real</h2>
+<p>Ao usar <em>Coletar a localização atual</em>, o app lê a posição real do aparelho para mostrá-la no mapa e usá-la como ponto inicial.
+Essa leitura acontece no aparelho. O Teleporta não grava a sua localização real em servidores e não a envia aos desenvolvedores.
+Como o mapa é carregado da internet, os serviços de mapa podem receber a região exibida (veja a seção 5).</p>
+
+<h2>5. Serviços de terceiros</h2>
+<p>O mapa do app é uma página carregada dentro do próprio aplicativo. Ao usá-lo, o aparelho se conecta (sempre por HTTPS) aos serviços abaixo. Cada um recebe o endereço IP do aparelho e os dados necessários para responder, e trata esses dados conforme a política dele.</p>
+<table>
+  <tr><th>Serviço</th><th>Para quê</th><th>O que recebe</th></tr>
+  <tr><td>CARTO (basemaps.cartocdn.com)</td><td>Imagens do mapa padrão</td><td>Região e nível de zoom exibidos</td></tr>
+  <tr><td>Esri / ArcGIS (arcgis.com, arcgisonline.com)</td><td>Satélite, relevo e nomes de lugares</td><td>Região e zoom exibidos; chave de acesso do app</td></tr>
+  <tr><td>OpenStreetMap Nominatim (nominatim.openstreetmap.org)</td><td>Busca de lugares e endereços</td><td>O texto que você digita na busca</td></tr>
+  <tr><td>Rotas OpenStreetMap (routing.openstreetmap.de) e OSRM (router.project-osrm.org)</td><td>Cálculo de rotas por ruas</td><td>Os pontos da rota</td></tr>
+  <tr><td>unpkg.com e cdn.jsdelivr.net</td><td>Biblioteca de mapa Leaflet</td><td>Apenas a requisição do arquivo</td></tr>
+  <tr><td>OpenStreetMap e OpenTopoMap</td><td>Mapa alternativo, usado só se os principais falharem</td><td>Região e zoom exibidos</td></tr>
+</table>
+<p>Políticas: <a href="https://carto.com/privacy/">CARTO</a> ·
+<a href="https://www.esri.com/en-us/privacy/overview">Esri</a> ·
+<a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation</a>.</p>
+
+<h2>6. Permissões do Android e para que servem</h2>
+<ul>
+  <li><strong>Internet:</strong> carregar o mapa, a busca e as rotas.</li>
+  <li><strong>Localização (precisa e aproximada):</strong> usada em <em>Coletar a localização atual</em>. O Android também exige essa permissão para o serviço em primeiro plano do tipo localização. É pedida só quando você usa esses recursos.</li>
+  <li><strong>Serviço em primeiro plano (localização):</strong> mantém a simulação funcionando com uma notificação visível, <em>Teleporta em execução</em>, enquanto ela estiver ativa.</li>
+  <li><strong>Notificações:</strong> mostrar essa notificação.</li>
+  <li><strong>Exibir sobre outros apps:</strong> desenhar o joystick e o mapa flutuante. O app não lê o conteúdo da tela de outros apps. É opcional.</li>
+  <li><strong>Arquivos:</strong> importar e exportar GPX e escolher a imagem de fundo usam o seletor de arquivos do Android. O app não tem acesso geral aos seus arquivos.</li>
+</ul>
+
+<h2>7. Compartilhamento</h2>
+<p>O Teleporta não vende nem compartilha dados com terceiros para publicidade. Os únicos envios para fora do aparelho são as consultas da seção 5 e o que você mesmo decidir compartilhar, como a ação <em>Compartilhar posição</em>, que abre o menu de compartilhamento do Android para você escolher o destino, ou um arquivo GPX que você exportar.</p>
+
+<h2>8. Segurança</h2>
+<p>As conexões usam HTTPS. O mapa roda numa janela interna que só abre páginas do próprio app. O app não permite backup automático dos seus dados.</p>
+
+<h2>9. Seus direitos</h2>
+<p>Como os dados do app ficam no seu aparelho, é lá que você os controla: pode ver, editar e apagar favoritos e histórico no app, ou apagar tudo limpando os dados do app. Se tiver dúvidas ou pedidos sobre privacidade (inclusive os previstos na LGPD), escreva para o contato acima.</p>
+
+<h2>10. Crianças</h2>
+<p>O Teleporta não é direcionado a crianças e não coleta dados pessoais de ninguém.</p>
+
+<h2>11. Uso responsável</h2>
+<p>O Teleporta é uma ferramenta de simulação de localização, para testes, demonstrações e uso pessoal. Você é responsável por usá-lo conforme a lei e os termos dos serviços que utiliza. Não use para fraude, para enganar outras pessoas ou para descumprir regras de outros apps ou serviços.</p>
+
+<h2>12. Mudanças nesta política</h2>
+<p>Se o app mudar a forma de tratar dados, atualizaremos esta página e a data no topo. Mudanças relevantes também serão informadas no app.</p>
+</section>
+
+<hr class="big">
+
+<!-- ===================== ENGLISH ===================== -->
+<section id="en" lang="en">
+<h1>Teleporta – Privacy Policy</h1>
+<p class="muted">Effective December 23, 2026 · Last updated: December 23, 2026</p>
+
+<div class="card">
+<strong>Summary.</strong> Teleporta has no accounts, no ads, no usage analytics and no server of its own.
+Your saved places, history, routes and settings stay only on your device. The app does not send your real location to the developers.
+To show maps, search places and calculate routes it contacts third-party services, listed below.
+</div>
+
+<h2>1. Who we are and how to reach us</h2>
+<p>Teleporta is an Android app that sets a simulated location on your device. Privacy contact:
+<a href="mailto:marcelokerry@gmail.com">marcelokerry@gmail.com</a>.</p>
+
+<h2>2. What the app does</h2>
+<p>You pick a point, a route or a GPX file on the map and Teleporta reports that position to Android as a mock location.
+To use it, you must select Teleporta under <em>Developer options › Select mock location app</em>.
+The app also offers a joystick and a floating map, shown over other apps, to move the simulated point.</p>
+
+<h2>3. Data that stays only on your device</h2>
+<ul>
+  <li>Saved places (favorites), history, routes and the last location used.</li>
+  <li>App settings: theme, color, speeds, joystick type and size.</li>
+  <li>A background image, if you pick one from your gallery (the copy is kept in the app's private storage).</li>
+  <li>Error report: if the app crashes, it stores a technical text on the device and shows it on the next launch with an option to copy it. Nothing is sent automatically.</li>
+</ul>
+<p>This data is not sent to us. It is deleted when you uninstall the app or clear its data in Android settings. You can also remove favorites and history inside the app.</p>
+
+<h2>4. Real location</h2>
+<p>When you use <em>Collect current location</em>, the app reads your device's real position to show it on the map and use it as a starting point.
+This happens on the device. Teleporta does not store your real location on servers and does not send it to the developers.
+Because the map is loaded from the internet, map services may receive the area being displayed (see section 5).</p>
+
+<h2>5. Third-party services</h2>
+<p>The app's map is a page loaded inside the app. When you use it, your device connects (always over HTTPS) to the services below. Each one receives the device's IP address and the data needed to answer, and handles it under its own policy.</p>
+<table>
+  <tr><th>Service</th><th>Purpose</th><th>What it receives</th></tr>
+  <tr><td>CARTO (basemaps.cartocdn.com)</td><td>Standard map imagery</td><td>Displayed area and zoom level</td></tr>
+  <tr><td>Esri / ArcGIS (arcgis.com, arcgisonline.com)</td><td>Satellite, terrain and place names</td><td>Displayed area and zoom; the app's access key</td></tr>
+  <tr><td>OpenStreetMap Nominatim (nominatim.openstreetmap.org)</td><td>Place and address search</td><td>The text you type in the search box</td></tr>
+  <tr><td>OpenStreetMap routing (routing.openstreetmap.de) and OSRM (router.project-osrm.org)</td><td>Road route calculation</td><td>The route points</td></tr>
+  <tr><td>unpkg.com and cdn.jsdelivr.net</td><td>Leaflet map library</td><td>Only the file request</td></tr>
+  <tr><td>OpenStreetMap and OpenTopoMap</td><td>Fallback map, used only if the main ones fail</td><td>Displayed area and zoom</td></tr>
+</table>
+<p>Policies: <a href="https://carto.com/privacy/">CARTO</a> ·
+<a href="https://www.esri.com/en-us/privacy/overview">Esri</a> ·
+<a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation</a>.</p>
+
+<h2>6. Android permissions and what they are for</h2>
+<ul>
+  <li><strong>Internet:</strong> load the map, search and routes.</li>
+  <li><strong>Location (precise and approximate):</strong> used by <em>Collect current location</em>. Android also requires it for a foreground service of the location type. It is requested only when you use these features.</li>
+  <li><strong>Foreground service (location):</strong> keeps the simulation running with a visible notification, <em>Teleporta is running</em>, while it is active.</li>
+  <li><strong>Notifications:</strong> show that notification.</li>
+  <li><strong>Display over other apps:</strong> draw the joystick and the floating map. The app does not read the content of other apps' screens. It is optional.</li>
+  <li><strong>Files:</strong> GPX import/export and choosing a background image use Android's file picker. The app has no general access to your files.</li>
+</ul>
+
+<h2>7. Sharing</h2>
+<p>Teleporta does not sell data or share it with third parties for advertising. The only transfers off the device are the requests in section 5 and whatever you choose to share yourself, such as the <em>Share position</em> action, which opens Android's share sheet so you choose the destination, or a GPX file you export.</p>
+
+<h2>8. Security</h2>
+<p>Connections use HTTPS. The map runs in an internal window that only opens the app's own pages. The app disables automatic backup of its data.</p>
+
+<h2>9. Your rights</h2>
+<p>Because the app's data lives on your device, that is where you control it: you can view, edit and delete favorites and history in the app, or erase everything by clearing the app's data. For privacy questions or requests (including those under Brazil's LGPD), write to the contact above.</p>
+
+<h2>10. Children</h2>
+<p>Teleporta is not directed to children and does not collect anyone's personal data.</p>
+
+<h2>11. Responsible use</h2>
+<p>Teleporta is a location-simulation tool for testing, demonstrations and personal use. You are responsible for using it lawfully and in line with the terms of the services you use. Do not use it for fraud, to deceive other people or to break the rules of other apps or services.</p>
+
+<h2>12. Changes to this policy</h2>
+<p>If the app changes how it handles data, we will update this page and the date at the top. Significant changes will also be announced in the app.</p>
+</section>
+
+</main>
+</body>
+</html>

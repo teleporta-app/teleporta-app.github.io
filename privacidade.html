@@ -67,14 +67,13 @@ Essa leitura acontece no aparelho. O Teleporta não grava a sua localização re
 Como o mapa é carregado da internet, os serviços de mapa podem receber a região exibida (veja a seção 5).</p>
 
 <h2>5. Serviços de terceiros</h2>
-<p>O mapa do app é uma página carregada dentro do próprio aplicativo. Ao usá-lo, o aparelho se conecta (sempre por HTTPS) aos serviços abaixo. Cada um recebe o endereço IP do aparelho e os dados necessários para responder, e trata esses dados conforme a política dele.</p>
+<p>O mapa do app é uma página que fica dentro do próprio aplicativo, junto com a biblioteca Leaflet (nada de código é baixado da internet). Ao usá-lo, o aparelho se conecta (sempre por HTTPS) aos serviços abaixo. Cada um recebe o endereço IP do aparelho e os dados necessários para responder, e trata esses dados conforme a política dele.</p>
 <table>
   <tr><th>Serviço</th><th>Para quê</th><th>O que recebe</th></tr>
   <tr><td>CARTO (basemaps.cartocdn.com)</td><td>Imagens do mapa padrão</td><td>Região e nível de zoom exibidos</td></tr>
   <tr><td>Esri / ArcGIS (arcgis.com, arcgisonline.com)</td><td>Satélite, relevo e nomes de lugares</td><td>Região e zoom exibidos; chave de acesso do app</td></tr>
   <tr><td>OpenStreetMap Nominatim (nominatim.openstreetmap.org)</td><td>Busca de lugares e endereços</td><td>O texto que você digita na busca</td></tr>
   <tr><td>Rotas OpenStreetMap (routing.openstreetmap.de) e OSRM (router.project-osrm.org)</td><td>Cálculo de rotas por ruas</td><td>Os pontos da rota</td></tr>
-  <tr><td>unpkg.com e cdn.jsdelivr.net</td><td>Biblioteca de mapa Leaflet</td><td>Apenas a requisição do arquivo</td></tr>
   <tr><td>OpenStreetMap e OpenTopoMap</td><td>Mapa alternativo, usado só se os principais falharem</td><td>Região e zoom exibidos</td></tr>
 </table>
 <p>Políticas: <a href="https://carto.com/privacy/">CARTO</a> ·
@@ -147,14 +146,13 @@ This happens on the device. Teleporta does not store your real location on serve
 Because the map is loaded from the internet, map services may receive the area being displayed (see section 5).</p>
 
 <h2>5. Third-party services</h2>
-<p>The app's map is a page loaded inside the app. When you use it, your device connects (always over HTTPS) to the services below. Each one receives the device's IP address and the data needed to answer, and handles it under its own policy.</p>
+<p>The app's map is a page stored inside the app, together with the Leaflet library (no code is downloaded from the internet). When you use it, your device connects (always over HTTPS) to the services below. Each one receives the device's IP address and the data needed to answer, and handles it under its own policy.</p>
 <table>
   <tr><th>Service</th><th>Purpose</th><th>What it receives</th></tr>
   <tr><td>CARTO (basemaps.cartocdn.com)</td><td>Standard map imagery</td><td>Displayed area and zoom level</td></tr>
   <tr><td>Esri / ArcGIS (arcgis.com, arcgisonline.com)</td><td>Satellite, terrain and place names</td><td>Displayed area and zoom; the app's access key</td></tr>
   <tr><td>OpenStreetMap Nominatim (nominatim.openstreetmap.org)</td><td>Place and address search</td><td>The text you type in the search box</td></tr>
   <tr><td>OpenStreetMap routing (routing.openstreetmap.de) and OSRM (router.project-osrm.org)</td><td>Road route calculation</td><td>The route points</td></tr>
-  <tr><td>unpkg.com and cdn.jsdelivr.net</td><td>Leaflet map library</td><td>Only the file request</td></tr>
   <tr><td>OpenStreetMap and OpenTopoMap</td><td>Fallback map, used only if the main ones fail</td><td>Displayed area and zoom</td></tr>
 </table>
 <p>Policies: <a href="https://carto.com/privacy/">CARTO</a> ·

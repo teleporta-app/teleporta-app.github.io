@@ -35,7 +35,7 @@
 <!-- ===================== PORTUGUÊS ===================== -->
 <section id="pt" lang="pt-BR">
 <h1>Teleporta – Política de Privacidade</h1>
-<p class="muted">Em vigor desde 23 de dezembro de 2026 · Última atualização: 23 de dezembro de 2026</p>
+<p class="muted">Em vigor desde 23 de dezembro de 2026 · Última atualização: 24 de dezembro de 2026</p>
 
 <div class="card">
 <strong>Resumo.</strong> O Teleporta não tem conta, não tem anúncios, não tem análise de uso e não tem servidor próprio.
@@ -55,6 +55,7 @@ O app também oferece um joystick e um mapa flutuante, exibidos sobre outros app
 <h2>3. Dados que ficam somente no seu aparelho</h2>
 <ul>
   <li>Posições salvas (favoritos), histórico, rotas e última localização usada.</li>
+  <li>Última posição real aproximada do aparelho, guardada pelo app para mostrar onde você está de verdade enquanto a simulação está ligada (veja a seção 4).</li>
   <li>Configurações do app: tema, cor, velocidades, tipo e tamanho do joystick.</li>
   <li>Imagem de fundo, se você escolher uma na galeria (a cópia fica na área privada do app).</li>
   <li>Relatório de erro: se o app fechar por falha, ele guarda um texto técnico no aparelho e mostra na próxima abertura com a opção de copiar. Nada é enviado automaticamente.</li>
@@ -62,12 +63,15 @@ O app também oferece um joystick e um mapa flutuante, exibidos sobre outros app
 <p>Esses dados não são enviados a nós. Eles são apagados quando você desinstala o app ou limpa os dados dele nas configurações do Android. Você também pode remover favoritos e histórico dentro do app.</p>
 
 <h2>4. Localização real</h2>
-<p>Ao usar <em>Coletar a localização atual</em>, o app lê a posição real do aparelho para mostrá-la no mapa e usá-la como ponto inicial.
-Essa leitura acontece no aparelho. O Teleporta não grava a sua localização real em servidores e não a envia aos desenvolvedores.
+<p>O Teleporta usa só a <strong>localização aproximada</strong> do aparelho (permissão ACCESS_COARSE_LOCATION). Ele lê a posição real aproximada nestas situações:
+ao usar <em>Coletar a localização atual</em> (para mostrá-la no mapa e usá-la como ponto inicial); ao tocar em <em>Seguir minha posição</em>;
+e, automaticamente, ao abrir o app e ao ligar uma simulação, quando ele guarda no aparelho a última posição real conhecida, para mostrá-la no mapa como <em>Você (real)</em> enquanto o GPS falso está ligado.
+Essa posição guardada é sobrescrita por uma mais nova e some quando você apaga os dados do app.</p>
+<p>Essas leituras acontecem no aparelho. O Teleporta não grava a sua localização real em servidores e não a envia aos desenvolvedores.
 Como o mapa é carregado da internet, os serviços de mapa podem receber a região exibida (veja a seção 5).</p>
 
 <h2>5. Serviços de terceiros</h2>
-<p>O mapa do app é uma página que fica dentro do próprio aplicativo, junto com a biblioteca Leaflet (nada de código é baixado da internet). Ao usá-lo, o aparelho se conecta (sempre por HTTPS) aos serviços abaixo. Cada um recebe o endereço IP do aparelho e os dados necessários para responder, e trata esses dados conforme a política dele.</p>
+<p>O mapa do app é uma página que fica dentro do próprio aplicativo, junto com a biblioteca Leaflet (nada de código é baixado da internet). Ao usá-lo, o aparelho se conecta (sempre por HTTPS) aos serviços abaixo. Cada um recebe o endereço IP do aparelho e os dados necessários para responder, e trata esses dados conforme a política dele. O app se identifica nessas consultas como “Teleporta” (com o e-mail de contato), como os serviços públicos pedem.</p>
 <table>
   <tr><th>Serviço</th><th>Para quê</th><th>O que recebe</th></tr>
   <tr><td>CARTO (basemaps.cartocdn.com)</td><td>Imagens do mapa padrão</td><td>Região e nível de zoom exibidos</td></tr>
@@ -83,7 +87,7 @@ Como o mapa é carregado da internet, os serviços de mapa podem receber a regi�
 <h2>6. Permissões do Android e para que servem</h2>
 <ul>
   <li><strong>Internet:</strong> carregar o mapa, a busca e as rotas.</li>
-  <li><strong>Localização (precisa e aproximada):</strong> usada em <em>Coletar a localização atual</em>. O Android também exige essa permissão para o serviço em primeiro plano do tipo localização. É pedida só quando você usa esses recursos.</li>
+  <li><strong>Localização aproximada:</strong> usada em <em>Coletar a localização atual</em>, em <em>Seguir minha posição</em> e para mostrar a posição real aproximada no mapa. O Android também exige essa permissão para o serviço em primeiro plano do tipo localização. O Teleporta não pede a localização precisa. A permissão é pedida no guia de boas-vindas, na primeira abertura, ou na primeira vez que você usa um desses recursos.</li>
   <li><strong>Serviço em primeiro plano (localização):</strong> mantém a simulação funcionando com uma notificação visível, <em>Teleporta em execução</em>, enquanto ela estiver ativa.</li>
   <li><strong>Notificações:</strong> mostrar essa notificação.</li>
   <li><strong>Exibir sobre outros apps:</strong> desenhar o joystick e o mapa flutuante. O app não lê o conteúdo da tela de outros apps. É opcional.</li>
@@ -114,7 +118,7 @@ Como o mapa é carregado da internet, os serviços de mapa podem receber a regi�
 <!-- ===================== ENGLISH ===================== -->
 <section id="en" lang="en">
 <h1>Teleporta – Privacy Policy</h1>
-<p class="muted">Effective December 23, 2026 · Last updated: December 23, 2026</p>
+<p class="muted">Effective December 23, 2026 · Last updated: December 24, 2026</p>
 
 <div class="card">
 <strong>Summary.</strong> Teleporta has no accounts, no ads, no usage analytics and no server of its own.
@@ -134,6 +138,7 @@ The app also offers a joystick and a floating map, shown over other apps, to mov
 <h2>3. Data that stays only on your device</h2>
 <ul>
   <li>Saved places (favorites), history, routes and the last location used.</li>
+  <li>The device's last approximate real position, kept by the app to show where you really are while the simulation is on (see section 4).</li>
   <li>App settings: theme, color, speeds, joystick type and size.</li>
   <li>A background image, if you pick one from your gallery (the copy is kept in the app's private storage).</li>
   <li>Error report: if the app crashes, it stores a technical text on the device and shows it on the next launch with an option to copy it. Nothing is sent automatically.</li>
@@ -141,12 +146,14 @@ The app also offers a joystick and a floating map, shown over other apps, to mov
 <p>This data is not sent to us. It is deleted when you uninstall the app or clear its data in Android settings. You can also remove favorites and history inside the app.</p>
 
 <h2>4. Real location</h2>
-<p>When you use <em>Collect current location</em>, the app reads your device's real position to show it on the map and use it as a starting point.
-This happens on the device. Teleporta does not store your real location on servers and does not send it to the developers.
+<p>Teleporta uses only the device's <strong>approximate location</strong> (ACCESS_COARSE_LOCATION permission). It reads your approximate real position when you use <em>Collect current location</em> (to show it on the map and use it as a starting point); when you tap <em>Follow my position</em>;
+and, automatically, when the app opens and when a simulation starts, when it keeps the last known real position on the device so it can show it on the map as <em>You (real)</em> while the mock location is on.
+This stored position is overwritten by a newer one and disappears when you clear the app's data.</p>
+<p>These readings happen on the device. Teleporta does not store your real location on servers and does not send it to the developers.
 Because the map is loaded from the internet, map services may receive the area being displayed (see section 5).</p>
 
 <h2>5. Third-party services</h2>
-<p>The app's map is a page stored inside the app, together with the Leaflet library (no code is downloaded from the internet). When you use it, your device connects (always over HTTPS) to the services below. Each one receives the device's IP address and the data needed to answer, and handles it under its own policy.</p>
+<p>The app's map is a page stored inside the app, together with the Leaflet library (no code is downloaded from the internet). When you use it, your device connects (always over HTTPS) to the services below. Each one receives the device's IP address and the data needed to answer, and handles it under its own policy. The app identifies itself in these requests as “Teleporta” (with the contact e-mail), as the public services require.</p>
 <table>
   <tr><th>Service</th><th>Purpose</th><th>What it receives</th></tr>
   <tr><td>CARTO (basemaps.cartocdn.com)</td><td>Standard map imagery</td><td>Displayed area and zoom level</td></tr>
@@ -162,7 +169,7 @@ Because the map is loaded from the internet, map services may receive the area b
 <h2>6. Android permissions and what they are for</h2>
 <ul>
   <li><strong>Internet:</strong> load the map, search and routes.</li>
-  <li><strong>Location (precise and approximate):</strong> used by <em>Collect current location</em>. Android also requires it for a foreground service of the location type. It is requested only when you use these features.</li>
+  <li><strong>Approximate location:</strong> used by <em>Collect current location</em>, <em>Follow my position</em> and to show your approximate real position on the map. Android also requires it for a foreground service of the location type. Teleporta does not ask for precise location. The permission is requested in the welcome guide on first launch, or the first time you use one of these features.</li>
   <li><strong>Foreground service (location):</strong> keeps the simulation running with a visible notification, <em>Teleporta is running</em>, while it is active.</li>
   <li><strong>Notifications:</strong> show that notification.</li>
   <li><strong>Display over other apps:</strong> draw the joystick and the floating map. The app does not read the content of other apps' screens. It is optional.</li>
